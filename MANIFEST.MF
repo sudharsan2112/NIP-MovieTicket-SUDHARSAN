@@ -1,0 +1,21 @@
+Manifest-Version: 1.0
+Pega-Codeset-Patch: 
+Operator: jackroseboss123@gmail.com
+Pega-Codeset-Name: Customer
+ArtifactVersion: 01.01.01
+Pega-Archive-Type: ApplicationBundle
+ArtifactType: application
+Pega-Codeset-Version: 06-01-01
+ArtifactName: NIPMovie
+Name: NIPMovie_010101_20260830T091821_GMT.zip
+Type: Product
+Synchronizable: false
+Product-Creation-Date: 2026-Aug-30 04:00:00
+Engine-Version: 08-26-01
+Export-Date: 2026-Aug-30 09:18:27
+Instance-Count: 3726
+Archive-Type: PegaArchive
+PRPC-Engine: 26.1.0 PRPC-26.1.0-103357 ()
+
+Name: FileMetadata
+
